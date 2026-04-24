@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react'
 import './Contact.css'
 
 const contactInfo = [
-  { icon: '📧', label: 'Email', value: 'hello@lewisclark.design', href: 'mailto:hello@lewisclark.design' },
+  { icon: '📧', label: 'Email', value: 'your@gmail.com', href: 'mailto:namey0736@gmail.com' },
   { icon: '📍', label: 'Location', value: 'San Francisco, CA', href: '#' },
   { icon: '🕐', label: 'Response Time', value: 'Within 24 hours', href: '#' },
 ]
